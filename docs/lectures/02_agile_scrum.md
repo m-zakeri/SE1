@@ -1,5 +1,7 @@
 # Unit 2 — Agile Development & Scrum
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/02_agile_scrum.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Explain agile values without reducing agility to "no documentation" or "no planning".

@@ -1,5 +1,7 @@
 # Unit 12 — Secure Software Engineering
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/12_security.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Integrate security concerns into requirements, design, implementation, testing, and deployment.

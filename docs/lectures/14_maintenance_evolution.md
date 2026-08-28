@@ -1,5 +1,7 @@
 # Unit 14 — Software Maintenance & Evolution
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/14_maintenance_evolution.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Classify corrective, adaptive, perfective, and preventive maintenance.

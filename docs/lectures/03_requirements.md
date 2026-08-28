@@ -1,5 +1,7 @@
 # Unit 3 — Requirements Engineering
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/03_requirements.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Distinguish functional requirements, quality requirements, constraints, and domain rules.

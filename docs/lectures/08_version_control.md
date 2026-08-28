@@ -1,5 +1,7 @@
 # Unit 8 — Version Control & Collaborative Development
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/08_version_control.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Use commits as coherent records of change.

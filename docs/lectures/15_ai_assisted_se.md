@@ -1,5 +1,7 @@
 # Unit 15 — AI-Assisted Software Engineering
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/15_ai_assisted_se.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Identify software engineering activities that can be accelerated by foundation models.

@@ -1,5 +1,7 @@
 # Unit 7 — Clean Code, Code Smells & Refactoring
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/07_clean_code_refactoring.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Identify maintainability problems at method, class, and dependency levels.

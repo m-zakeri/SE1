@@ -1,5 +1,7 @@
 # Unit 10 — Continuous Integration, Delivery & DevOps
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/10_cicd_devops.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Explain continuous integration as a team practice, not merely a CI server.

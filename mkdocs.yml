@@ -99,22 +99,24 @@ nav:
       - FAQ: course/faq.md
   - Lectures:
       - Table of Contents: lectures/README.md
-      - Unit 0 — Introduction: lectures/00_introduction.md
-      - Unit 1 — Processes & Life Cycles: lectures/01_processes.md
-      - Unit 2 — Agile & Scrum: lectures/02_agile_scrum.md
-      - Unit 3 — Requirements Engineering: lectures/03_requirements.md
-      - Unit 4 — Modeling with UML: lectures/04_modeling_uml.md
-      - Unit 5 — Architecture: lectures/05_architecture.md
-      - Unit 6 — Design Principles & Patterns: lectures/06_design.md
-      - Unit 7 — Clean Code & Refactoring: lectures/07_clean_code_refactoring.md
-      - Unit 8 — Version Control & Collaboration: lectures/08_version_control.md
-      - Unit 9 — Software Testing: lectures/09_testing.md
-      - Unit 10 — CI/CD & DevOps: lectures/10_cicd_devops.md
-      - Unit 11 — Quality & Technical Debt: lectures/11_quality_debt.md
-      - Unit 12 — Secure Software Engineering: lectures/12_security.md
-      - Unit 13 — Project Management & Estimation: lectures/13_management_estimation.md
-      - Unit 14 — Maintenance & Evolution: lectures/14_maintenance_evolution.md
-      - Unit 15 — AI-Assisted Software Engineering: lectures/15_ai_assisted_se.md
+      - Lecture 1 — Introduction: lectures/01_introduction.md
+      - Lecture 2 — Software Processes: lectures/02_sw_processes.md
+      - Lecture 3 — Agile Software Development: lectures/03_agile_development.md
+      - Lecture 4 — Requirements Engineering: lectures/04_requirements_engineering.md
+      - Lecture 5 — System Modeling: lectures/05_system_modeling.md
+      - Lecture 6 — Software Architectural Design: lectures/06_architectural_design.md
+      - Lecture 7 — Microservices Architecture: lectures/07_microservices_architecture.md
+      - Lecture 8 — Software Design and Implementation: lectures/08_design_implementation.md
+      - Lecture 9 — Software Testing: lectures/09_software_testing.md
+      - Lecture 10 — DevOps and Code Management: lectures/10_devops_code_management.md
+      - Lecture 11 — Software Deployment: lectures/11_software_deployment.md
+      - Lecture 12 — Software Evolution: lectures/12_software_evolution.md
+      - Additional Topics:
+          - Overview: lectures/additional/index.md
+          - Quality & Technical Debt: lectures/additional/quality_debt.md
+          - Secure Software Engineering: lectures/additional/security.md
+          - Project Management & Estimation: lectures/additional/management_estimation.md
+          - AI-Assisted Software Engineering: lectures/additional/ai_assisted_se.md
   - Labs:
       - Overview: labs/index.md
       - Lab 1 — Git & GitHub: labs/01_git_github.md
