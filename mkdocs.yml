@@ -1,0 +1,146 @@
+site_name: Software Engineering I Course and Lab.
+site_url: https://m-zakeri.github.io/SE1
+repo_url: https://github.com/m-zakeri/SE1
+repo_name: m-zakeri/SE1
+edit_uri: edit/master/docs/
+site_description: Practical software engineering course materials, lectures, labs, assignments, and project guidance
+site_author: Morteza Zakeri
+copyright: 2025 - 2026 &copy; Morteza Zakeri. Course materials for educational use (only).
+
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: default
+      primary: purple
+      accent: red
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: purple
+      accent: red
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  icon:
+    logo: material/source-branch
+    repo: fontawesome/brands/github
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.tracking
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.tooltips
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+plugins:
+  - search
+  - tags
+
+extra_css:
+  - stylex.css
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - pymdownx.caret
+  - pymdownx.critic
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Announcements: announcements.md
+  - Course:
+      - Overview: course/index.md
+      - Syllabus: course/syllabus.md
+      - Policies: course/policies.md
+      - Resources: course/resources.md
+      - FAQ: course/faq.md
+  - Lectures:
+      - Table of Contents: lectures/README.md
+      - Unit 0 — Introduction: lectures/00_introduction.md
+      - Unit 1 — Processes & Life Cycles: lectures/01_processes.md
+      - Unit 2 — Agile & Scrum: lectures/02_agile_scrum.md
+      - Unit 3 — Requirements Engineering: lectures/03_requirements.md
+      - Unit 4 — Modeling with UML: lectures/04_modeling_uml.md
+      - Unit 5 — Architecture: lectures/05_architecture.md
+      - Unit 6 — Design Principles & Patterns: lectures/06_design.md
+      - Unit 7 — Clean Code & Refactoring: lectures/07_clean_code_refactoring.md
+      - Unit 8 — Version Control & Collaboration: lectures/08_version_control.md
+      - Unit 9 — Software Testing: lectures/09_testing.md
+      - Unit 10 — CI/CD & DevOps: lectures/10_cicd_devops.md
+      - Unit 11 — Quality & Technical Debt: lectures/11_quality_debt.md
+      - Unit 12 — Secure Software Engineering: lectures/12_security.md
+      - Unit 13 — Project Management & Estimation: lectures/13_management_estimation.md
+      - Unit 14 — Maintenance & Evolution: lectures/14_maintenance_evolution.md
+      - Unit 15 — AI-Assisted Software Engineering: lectures/15_ai_assisted_se.md
+  - Labs:
+      - Overview: labs/index.md
+      - Lab 1 — Git & GitHub: labs/01_git_github.md
+      - Lab 2 — Requirements to Issues: labs/02_requirements_issues.md
+      - Lab 3 — UML & Architecture: labs/03_uml_architecture.md
+      - Lab 4 — Automated Testing: labs/04_testing.md
+      - Lab 5 — CI Pipeline: labs/05_ci.md
+      - Lab 6 — Code Review & Quality: labs/06_code_review.md
+  - Assignments:
+      - Overview: assignments/index.md
+      - A1 — Requirements & Backlog: assignments/a1_requirements.md
+      - A2 — Architecture & Design: assignments/a2_design.md
+      - A3 — Testing & Quality: assignments/a3_testing_quality.md
+  - Semester Project:
+      - Project Overview: project/index.md
+      - Milestones: project/milestones.md
+      - Rubric: project/rubric.md
+      - Demo Checklist: project/demo_checklist.md
+  - Calendar: calendar/index.md
+  - Issue Tracker: https://github.com/m-zakeri/SoftwareEngineering/issues
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/m-zakeri
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/mortazazakeri
+    - icon: fontawesome/brands/telegram
+      link: https://t.me/mztel
