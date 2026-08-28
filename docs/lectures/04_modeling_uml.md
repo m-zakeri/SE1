@@ -1,5 +1,7 @@
 # Unit 4 — Modeling with UML
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/04_modeling_uml.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Select an appropriate model for a question rather than diagramming everything.

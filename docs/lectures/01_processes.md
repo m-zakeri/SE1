@@ -1,5 +1,7 @@
 # Unit 1 — Software Processes & Life Cycles
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/01_processes.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Compare plan-driven, iterative, incremental, spiral, and continuous-development approaches.

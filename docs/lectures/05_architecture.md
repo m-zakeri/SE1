@@ -1,5 +1,7 @@
 # Unit 5 — Software Architecture
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/05_architecture.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Explain architecture as high-impact structural decisions and constraints.

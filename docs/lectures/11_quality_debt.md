@@ -1,5 +1,7 @@
 # Unit 11 — Software Quality & Technical Debt
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/11_quality_debt.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Reason about functional suitability, performance, compatibility, usability, reliability, security, maintainability, and portability.

@@ -1,5 +1,7 @@
 # Unit 6 — Design Principles & Patterns
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/06_design.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Explain cohesion, coupling, information hiding, and dependency direction.

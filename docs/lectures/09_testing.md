@@ -1,5 +1,7 @@
 # Unit 9 — Software Testing
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/09_testing.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Design tests at unit, integration, system, and acceptance levels.

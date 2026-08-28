@@ -56,9 +56,18 @@ The course favors small, inspectable increments. Students should be able to demo
 
 Select one primary textbook and use the others as supporting references:
 
-- Ian Sommerville, *Software Engineering*.
-- Roger S. Pressman and Bruce R. Maxim, *Software Engineering: A Practitioner's Approach*.
+- Ian Sommerville, *Software Engineering*, 10th Edition (2016).
+- Roger S. Pressman and Bruce R. Maxim, *Software Engineering: A Practitioner's Approach* (2020).
+- Ian Sommerville, *Engineering Software Products* (2021).
+- *Software Engineering: Basic Principles and Best Practices* (2023).
 - Robert C. Martin, *Clean Code* (selected chapters, with critical discussion).
 - Martin Fowler, *Refactoring* (selected techniques and catalog entries).
+
+### Suggested supplementary reading
+
+These are useful but cover a narrower slice of the syllabus than the primary textbooks above, so treat them as optional, topic-specific reading rather than a main text:
+
+- *Design Thinking for Software Engineering* (2022) — supplementary perspective on the requirements/design phase from a design-thinking angle rather than a traditional SE process view.
+- *Agile-TDD-BDD* — supplementary, focused reference for the Agile development and testing/TDD/BDD modules only.
 
 See [Resources](resources.md) for standards and online references.

@@ -1,5 +1,7 @@
 # Unit 13 — Project Management, Estimation & Risk
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/13_management_estimation.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Decompose work while preserving outcome focus.

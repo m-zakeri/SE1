@@ -1,5 +1,7 @@
 # Unit 0 — Introduction to Software Engineering
 
+[:material-file-pdf-box: Download slides (PDF)](../assets/slides/00_introduction.pdf){ .md-button .md-button--primary }
+
 ## Learning objectives
 
 - Distinguish software engineering from programming alone.
